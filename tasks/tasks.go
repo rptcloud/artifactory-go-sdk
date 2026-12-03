@@ -7,9 +7,9 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/raynaluzier/artifactory-go-sdk/common"
-	"github.com/raynaluzier/artifactory-go-sdk/operations"
-	"github.com/raynaluzier/artifactory-go-sdk/search"
+	"github.com/rptcloud/artifactory-go-sdk/common"
+	"github.com/rptcloud/artifactory-go-sdk/operations"
+	"github.com/rptcloud/artifactory-go-sdk/search"
 )
 
 type TaskStatus string

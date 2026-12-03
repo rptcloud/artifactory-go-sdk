@@ -70,12 +70,12 @@ The `archive-tasks.go` file contains functions related more involved tasks that 
 ## Function Reference
 A reference outline of each function's behavior and any special notes can be found in the corresponding documents below.
 
-- [Common](https://github.com/raynaluzier/artifactory-go-sdk/blob/main/docs/common.md)
+- [Common](https://github.com/rptcloud/artifactory-go-sdk/blob/main/docs/common.md)
 
-- [Operations/General](https://github.com/raynaluzier/artifactory-go-sdk/blob/main/docs/ops-general.md)
+- [Operations/General](https://github.com/rptcloud/artifactory-go-sdk/blob/main/docs/ops-general.md)
 
-- [Operations/Properties](https://github.com/raynaluzier/artifactory-go-sdk/blob/main/docs/ops-properties.md)
+- [Operations/Properties](https://github.com/rptcloud/artifactory-go-sdk/blob/main/docs/ops-properties.md)
 
-- [Search](https://github.com/raynaluzier/artifactory-go-sdk/blob/main/docs/search.md)
+- [Search](https://github.com/rptcloud/artifactory-go-sdk/blob/main/docs/search.md)
 
-- [Tasks](https://github.com/raynaluzier/artifactory-go-sdk/blob/main/docs/tasks.md)
+- [Tasks](https://github.com/rptcloud/artifactory-go-sdk/blob/main/docs/tasks.md)

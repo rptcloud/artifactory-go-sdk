@@ -4,11 +4,11 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/raynaluzier/artifactory-go-sdk/common"
-	_ "github.com/raynaluzier/artifactory-go-sdk/operations"
-	_ "github.com/raynaluzier/artifactory-go-sdk/search"
-	"github.com/raynaluzier/artifactory-go-sdk/tasks"
-	"github.com/raynaluzier/artifactory-go-sdk/util"
+	"github.com/rptcloud/artifactory-go-sdk/common"
+	_ "github.com/rptcloud/artifactory-go-sdk/operations"
+	_ "github.com/rptcloud/artifactory-go-sdk/search"
+	"github.com/rptcloud/artifactory-go-sdk/tasks"
+	"github.com/rptcloud/artifactory-go-sdk/util"
 )
 
 func main(){

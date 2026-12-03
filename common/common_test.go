@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"testing"
 
-	"github.com/raynaluzier/artifactory-go-sdk/util"
+	"github.com/rptcloud/artifactory-go-sdk/util"
 )
 
 func TestCheckResponseStatus(t *testing.T) {

@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/raynaluzier/artifactory-go-sdk/util"
+	"github.com/rptcloud/artifactory-go-sdk/util"
 )
 
 func TestUploadFileStreamsSourceAndUsesActualFilename(t *testing.T) {

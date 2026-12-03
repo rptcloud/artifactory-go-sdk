@@ -8,8 +8,8 @@ import (
 	"log"
 	"net/http"
 
-	"github.com/raynaluzier/artifactory-go-sdk/common"
-	"github.com/raynaluzier/artifactory-go-sdk/util"
+	"github.com/rptcloud/artifactory-go-sdk/common"
+	"github.com/rptcloud/artifactory-go-sdk/util"
 )
 
 func GetArtifactsByNameRepo(artifName, repo string) ([]string, error) {

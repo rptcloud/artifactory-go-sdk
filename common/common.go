@@ -15,7 +15,7 @@ import (
 	"runtime"
 	"strings"
 
-	"github.com/raynaluzier/artifactory-go-sdk/util"
+	"github.com/rptcloud/artifactory-go-sdk/util"
 )
 
 var logLevel slog.Level

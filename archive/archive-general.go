@@ -8,9 +8,9 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/raynaluzier/artifactory-go-sdk/common"
-	"github.com/raynaluzier/artifactory-go-sdk/operations"
-	"github.com/raynaluzier/artifactory-go-sdk/util"
+	"github.com/rptcloud/artifactory-go-sdk/common"
+	"github.com/rptcloud/artifactory-go-sdk/operations"
+	"github.com/rptcloud/artifactory-go-sdk/util"
 )
 
 type Contents struct {

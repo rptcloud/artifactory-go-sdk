@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/raynaluzier/artifactory-go-sdk/util"
+	"github.com/rptcloud/artifactory-go-sdk/util"
 )
 
 func TestClientPropertyMethodsUseExplicitToken(t *testing.T) {
